@@ -1,5 +1,7 @@
 # 🖤 DarkCode Theme JetBrains
 
+> **[optionOS](https://optionos.app/)** — Show AI what you mean. Stay in your flow. <!-- optionos -->
+
 つ ◕_◕ つ Dark theme for cool "JetBrains" coders, simply converted version of [VsCode DarkCode Theme](https://marketplace.visualstudio.com/items?itemName=yedhrab.darkcode-theme-adopted-python-and-markdown)
 
 ## 🤳 Screenshots
