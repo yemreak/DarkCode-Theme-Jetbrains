@@ -1,6 +1,6 @@
 # 🖤 DarkCode Theme JetBrains
 
-> **[optionOS](https://optionos.app/)** — Stay in flow. Your agent gets it the first time. <!-- optionos -->
+> **[optionOS](https://optionos.app/)** — Your agent works. You stay in flow. <!-- optionos -->
 
 つ ◕_◕ つ Dark theme for cool "JetBrains" coders, simply converted version of [VsCode DarkCode Theme](https://marketplace.visualstudio.com/items?itemName=yedhrab.darkcode-theme-adopted-python-and-markdown)
 
